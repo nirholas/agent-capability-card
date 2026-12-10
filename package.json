@@ -1,6 +1,27 @@
 {
   "name": "agent-capability-card",
   "version": "0.1.0",
+  "description": "Static browser tool that turns key: value lines (name, endpoint, capabilities, any other field) describing an AI agent into a SHA-256 hashed JSON record, with a byte meter against Solana's 4,096-byte v1 limit. Free-form fields, no schema. Runs locally.",
+  "keywords": [
+    "ai-agents",
+    "agent-metadata",
+    "json",
+    "solana",
+    "transaction-v1",
+    "wallet-standard",
+    "web-crypto",
+    "static-site",
+    "browser-tool"
+  ],
+  "homepage": "https://nirholas.github.io/agent-capability-card/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nirholas/agent-capability-card.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nirholas/agent-capability-card/issues"
+  },
+  "license": "MIT",
   "private": true,
   "type": "module",
   "scripts": {

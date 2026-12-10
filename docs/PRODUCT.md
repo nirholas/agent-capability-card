@@ -2,7 +2,7 @@
 
 ## Job to be done
 
-Generate machine-readable agent endpoint, pricing, and capability metadata.
+Turn `key: value` lines describing an AI agent (name, endpoint, capabilities and any other field) into a hashed JSON record and show how it sizes against the 4,096-byte Solana transaction v1 limit.
 
 ## User flow
 
